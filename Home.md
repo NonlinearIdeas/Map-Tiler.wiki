@@ -18,3 +18,8 @@ See front matter in [MapTiler.py](https://github.com/NonlinearIdeas/Map-Tiler/bl
 # Dependencies
 * Uses the Python Image Library
 * Uses [docopt](http://docopt.org/) for the options parsing.  The file is included in the project.
+
+***
+# Future Work
+* Modify the script so that it merges in the changes to an existing .tmx file if it already exists.  This will
+help a lot in the work flow when you change the maps slightly.
