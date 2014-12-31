@@ -12,7 +12,7 @@ The Map Tiler is a python script designed to turn a map constructed from multipl
 
 ***
 # Usage
-See front matter in MapTiler.py file.
+See front matter in [MapTiler.py](https://github.com/NonlinearIdeas/Map-Tiler/blob/master/MapTiler.py) file.
 
 *** 
 # Dependencies
