@@ -23,8 +23,12 @@ Usage: MapTiler.py  [--tileWidth=WIDTH]
                     [--forceSquareTileset]
                     [--verbose]
                     [<layerImage>...]
+
+Arguments:
+
+
 Options:
-    layerImage                  A sequence of image files to be used as
+    layerImage                  A list of image files to be used as
                                 inputs.  They will be processed and
                                 placed into the .tmx file in the
                                 order entered.  Or sorted if a
