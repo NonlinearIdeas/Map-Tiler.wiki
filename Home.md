@@ -12,11 +12,11 @@ The Map Tiler is a python script designed to turn a map constructed from multipl
 ***
 # Features
 * Automatically merges duplicate tiles by checking for one of eight transformations (flipX, flipY, flipDiag).
-* Allows you to specify an rectangle in the input image to use for processing.
+* Allows you to specify a rectangle in the input image to use for processing.
 * Allows you specify files individually on the command line or by a pattern or both.
 * Allows you to specify the output file names.
 * Generates tilesets as a power of 2 in width x height.  You can force it to be square or not.
-* Generates "rooms" if you tell it what layers are "floors", "walls", "doors", and "portals". 
+* The script can generate"rooms" if you tell it what layers are "floors", "walls", "doors", and "portals". Room "tiles" are created and put into a "ROOMS" layer in Tiled.  Room tiles are random colors.  Room tiles have a "ROOM" property on them with room number (0..) as the value.  The room generator looks at portals and doors that go over an EDGE, not just the tile.  
 * MIT Licensed
 
 ***
