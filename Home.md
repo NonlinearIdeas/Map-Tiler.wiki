@@ -16,6 +16,7 @@ The Map Tiler is a python script designed to turn a map constructed from multipl
 * Allows you specify files individually on the command line or by a pattern or both.
 * Allows you to specify the output file names.
 * Generates tilesets as a power of 2 in width x height.  You can force it to be square or not.
+* Generates "rooms" if you tell it what layers are "floors", "walls", "doors", and "portals". 
 * MIT Licensed
 
 ***
@@ -29,8 +30,7 @@ See front matter in [MapTiler.py](https://github.com/NonlinearIdeas/Map-Tiler/bl
 
 ***
 # Future Work
-* Modify the script so that it merges in the changes to an existing .tmx file if it already exists.  This will
-help a lot in the work flow when you change the maps slightly.
+* There is an option to "merge" changes into an existing .tmx file.  The idea was that on the first pass through, you would create the layers and then when you changed your artwork, you could then re-run the script with minimal impact to data you put into Tiled.  This has varied levels of success, so use it with caution.
 
 ***
 # Known Issues
