@@ -9,6 +9,7 @@ The Map Tiler is a python script designed to turn a map constructed from multipl
 * [Future Work](https://github.com/NonlinearIdeas/Map-Tiler/wiki#future-work)
 * [Known Issues](https://github.com/NonlinearIdeas/Map-Tiler/wiki#known-issues)
 * [Screenshots](https://github.com/NonlinearIdeas/Map-Tiler/wiki#screenshots)
+
 ***
 # Features
 * Automatically merges duplicate tiles by checking for one of eight transformations (flipX, flipY, flipDiag).
